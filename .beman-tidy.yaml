@@ -4,6 +4,8 @@
 # Check documentation for beman-tidy here:
 # https://github.com/bemanproject/beman-tidy/blob/main/README.md
 
-disabled_rules: []
+disabled_rules:
+    # TODO: Enable once codeowners decide whether to move the API into namespace beman::copyable_function (see bemanproject/beman-tidy#253).
+    - cpp.namespace
 ignored_paths:
     - infra/
